@@ -259,6 +259,7 @@ def draw(
 
     header = f"{'PID':>7} {'USER':<10} {'%CPU':>6} {'%MEM':>6} {'DTIME+':>12} {'TIME+':>12} COMMAND"
     stdscr.addnstr(1, 0, truncate(header, width - 1), width - 1, curses.A_REVERSE)
+    stdscr.chgat(1, 0, width, curses.A_REVERSE)
 
     max_rows = max(0, height - 2)
 
