@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mytop"
+version = "0.1.0"
+description = "Linux terminal process viewers with CPU, memory, and I/O deltas"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+authors = [
+  { name = "mytop contributors" }
+]
+keywords = ["top", "iotop", "curses", "procfs", "linux"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console :: Curses",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: System :: Monitoring",
+]
+
+[project.scripts]
+mytop = "mytop:main"
+myiotop = "myiotop:main"
+
+[tool.setuptools]
+py-modules = ["mytop", "myiotop", "mytop_core"]

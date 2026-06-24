@@ -20,9 +20,30 @@ An extended viewer that includes the same CPU and memory columns plus per-proces
 
 No third-party Python packages are required.
 
+## Installation
+
+Install the project from the repository root:
+
+```bash
+python3 -m pip install .
+```
+
+For editable development installs, use:
+
+```bash
+python3 -m pip install -e .
+```
+
 ## Usage
 
-Run either tool directly:
+After installation, run either console command:
+
+```bash
+mytop
+myiotop
+```
+
+You can also run the Python files directly from the repository checkout:
 
 ```bash
 python3 mytop.py
