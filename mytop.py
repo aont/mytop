@@ -21,7 +21,7 @@ def main():
             parsed_args,
             specs=specs,
             default_columns=BASE_COLUMNS,
-            title_name="dtop",
+            title_name="mytop",
         ),
         args,
     )

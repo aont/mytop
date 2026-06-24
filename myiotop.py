@@ -140,7 +140,7 @@ def main():
             parsed_args,
             specs=specs,
             default_columns=DEFAULT_COLUMNS,
-            title_name="dtop",
+            title_name="myiotop",
             extra_collector=read_proc_io,
             extra_delta_builder=delta_io,
             extra_sort_keys=IO_SORT_KEYS,
